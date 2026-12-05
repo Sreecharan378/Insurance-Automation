@@ -156,3 +156,28 @@ npx playwright show-report
 Completed initial automation suite with 87 passing tests across three browsers.
 
 **Automation Framework:** Playwright with JavaScript
+## Project Information
+
+**Project Name:** Insurance Application Automation Testing
+
+**Role:** QA Automation Engineer (Project)
+
+**Automation Tool:** Playwright
+
+**Programming Language:** JavaScript
+
+**Design Pattern:** Page Object Model (POM)
+
+**Browsers Tested:** Chromium, Firefox, WebKit
+
+**Total Test Cases:** 87 Passed
+
+**Testing Types:**
+- Functional Testing
+- Negative Testing
+- Boundary Value Testing
+- Form Validation Testing
+- Payment Testing
+- Cross-Browser Testing
+
+**GitHub Repository:** https://github.com/Sreecharan378/Insurance-Automation
